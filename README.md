@@ -5,11 +5,11 @@ This repository hosts the latest public resume PDF for my portfolio website.
 Public file:
 
 ```txt
-resume.pdf
+Fahad_Resume.pdf
 ```
 
 Recommended portfolio link:
 
 ```txt
-https://raw.githubusercontent.com/fahad1722/resume/main/resume.pdf
+https://cdn.jsdelivr.net/gh/fahad1722/Resume@main/Fahad_Resume.pdf
 ```
